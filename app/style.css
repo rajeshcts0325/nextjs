@@ -1,0 +1,461 @@
+/* =========================================
+   ABOUT PAGE - ODISHA RISING FOUNDATION
+========================================= */
+
+.about-page {
+    --about-green: #164d3b;
+    --about-dark: #103b2e;
+    --about-gold: #d99a48;
+    --about-cream: #f8f7f1;
+    --about-text: #5f6b65;
+    background: #fff;
+    overflow: hidden;
+}
+
+/* CONTAINER */
+
+.about-container {
+    width: 90%;
+    max-width: 1240px;
+    margin: auto;
+}
+
+/* HERO */
+
+.about-hero {
+    position: relative;
+    padding: 105px 0 90px;
+    background:
+        radial-gradient(
+            circle at 90% 10%,
+            rgba(217,154,72,.10),
+            transparent 28%
+        ),
+        var(--about-cream);
+}
+
+.about-hero-grid {
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    align-items: center;
+    gap: 75px;
+}
+
+/* LEFT CONTENT */
+
+.about-hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.about-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--about-gold);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 28px;
+}
+
+.eyebrow-line {
+    width: 38px;
+    height: 2px;
+    background: var(--about-gold);
+}
+
+.about-heading {
+    color: var(--about-green);
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(38px, 4.2vw, 59px);
+    font-weight: 600;
+    line-height: 1.13;
+    letter-spacing: -1.8px;
+    margin: 0 0 28px;
+}
+
+.about-description {
+    color: var(--about-text);
+    font-size: 16px;
+    line-height: 1.95;
+    max-width: 570px;
+}
+
+.about-description p {
+    margin: 0 0 16px;
+}
+
+.about-description b,
+.about-description strong {
+    color: var(--about-green);
+}
+
+.about-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 38px;
+}
+
+.about-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    padding: 15px 25px;
+    background: var(--about-green);
+    color: #fff;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    transition: .3s ease;
+}
+
+.about-cta:hover {
+    background: var(--about-gold);
+    transform: translateY(-3px);
+}
+
+.cta-arrow {
+    font-size: 19px;
+}
+
+.about-location {
+    color: #89918b;
+    font-size: 13px;
+    letter-spacing: .5px;
+}
+
+/* RIGHT IMAGE */
+
+.about-visual {
+    position: relative;
+    padding: 0 0 30px 25px;
+}
+
+.about-image-frame {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 510px;
+    overflow: hidden;
+    border-radius: 160px 12px 12px 12px;
+    background: #e7ede8;
+    box-shadow: 0 25px 60px rgba(22,77,59,.12);
+}
+
+.about-main-image {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform .6s ease;
+}
+
+.about-image-frame:hover .about-main-image {
+    transform: scale(1.045);
+}
+
+.about-image-fallback {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 35px;
+    text-align: center;
+    color: white;
+    background:
+        radial-gradient(circle at 80% 20%, #d99a48, transparent 30%),
+        linear-gradient(145deg, #103b2e, #327458);
+}
+
+.about-image-fallback span {
+    font-size: 13px;
+    letter-spacing: 5px;
+    color: #e9c18d;
+}
+
+.about-image-fallback h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin: 20px 0;
+}
+
+.about-image-fallback p {
+    max-width: 260px;
+    color: #e3eae5;
+}
+
+.about-image-label {
+    position: absolute;
+    z-index: 2;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: white;
+    padding: 17px 23px;
+    border-radius: 5px;
+    box-shadow: 0 8px 30px rgba(0,0,0,.08);
+    color: var(--about-green);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.label-dot {
+    width: 9px;
+    height: 9px;
+    background: var(--about-gold);
+    border-radius: 50%;
+}
+
+.about-image-decoration {
+    position: absolute;
+    top: -24px;
+    right: -20px;
+    width: 120px;
+    height: 120px;
+    border: 1px solid rgba(217,154,72,.55);
+    border-radius: 50%;
+    z-index: 0;
+}
+
+/* MISSION SECTION */
+
+.about-mission {
+    padding: 75px 0;
+    background: #fff;
+}
+
+.mission-card {
+    position: relative;
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    align-items: center;
+    gap: 65px;
+    padding: 55px 60px;
+    background: var(--about-green);
+    border-radius: 8px;
+    overflow: hidden;
+    color: white;
+}
+
+.mission-left,
+.mission-content {
+    position: relative;
+    z-index: 1;
+}
+
+.mission-eyebrow {
+    display: inline-block;
+    color: #e9b875;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.mission-left h2 {
+    color: #fff;
+    font-family: Georgia, serif;
+    font-size: 34px;
+    line-height: 1.35;
+    font-weight: 500;
+    margin: 0;
+}
+
+.mission-content {
+    color: #e2ebe5;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.mission-content p {
+    margin: 0 0 12px;
+}
+
+.mission-content b,
+.mission-content strong {
+    color: #f0c68e;
+}
+
+.mission-decoration {
+    position: absolute;
+    right: 25px;
+    bottom: -100px;
+    color: rgba(255,255,255,.06);
+    font-size: 260px;
+    line-height: 1;
+}
+
+/* BOTTOM MESSAGE */
+
+.about-bottom {
+    padding: 45px 0 95px;
+    text-align: center;
+}
+
+.about-bottom-content span {
+    color: var(--about-gold);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.about-bottom-content h2 {
+    max-width: 700px;
+    margin: 20px auto 0;
+    color: var(--about-green);
+    font-family: Georgia, serif;
+    font-size: 35px;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+
+    .about-hero-grid {
+        gap: 40px;
+    }
+
+    .about-image-frame {
+        height: 430px;
+    }
+
+    .mission-card {
+        gap: 35px;
+        padding: 40px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .about-hero {
+        padding: 65px 0 55px;
+    }
+
+    .about-hero-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .about-heading {
+        font-size: 40px;
+        letter-spacing: -1px;
+    }
+
+    .about-visual {
+        padding-left: 15px;
+        margin-right: 10px;
+    }
+
+    .about-image-frame {
+        height: 390px;
+        border-radius: 110px 10px 10px 10px;
+    }
+
+    .about-image-decoration {
+        right: -8px;
+    }
+
+    .about-mission {
+        padding: 45px 0;
+    }
+
+    .mission-card {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 35px 25px;
+    }
+
+    .mission-left h2 {
+        font-size: 29px;
+    }
+
+    .about-bottom {
+        padding: 30px 0 65px;
+    }
+
+    .about-bottom-content h2 {
+        font-size: 29px;
+    }
+
+}
+
+@media (max-width: 420px) {
+
+    .about-heading {
+        font-size: 34px;
+    }
+
+    .about-image-frame {
+        height: 320px;
+    }
+
+    .about-actions {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .mission-card {
+        padding: 30px 20px;
+    }
+
+}
+
+
+.site-header {
+    background: #164d3b;
+    color: white;
+}
+
+.site-header .wrap {
+    max-width: 1240px;
+    width: 90%;
+    margin: auto;
+    padding: 18px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.site-brand {
+    color: white;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.site-header nav {
+    display: flex;
+    gap: 25px;
+}
+
+.site-header nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.site-header nav a:hover {
+    color: #e9b875;
+}
+
+@media(max-width: 480px) {
+    .site-header nav {
+        gap: 12px;
+    }
+
+    .site-brand {
+        font-size: 13px;
+    }
+}
